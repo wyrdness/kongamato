@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/kongamato",
     "maintainers": [
       {
@@ -16,111 +16,297 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "kongamato",
     "name": "Kongamato",
-    "aliases": [],
-    "category": "CRYPTID",
-    "subcategory": "Reptilian/Pterosaur-like",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "Kongamato", "language": "Kaonde (Bantu)", "region": "Zambia / DRC borderlands", "meaning": "approximately 'overturner / breaker of boats'" },
+      { "name": "Olitiau", "region": "Cameroon", "meaning": "another African pterosaur-like cryptid sometimes grouped with the kongamato in cryptozoological literature" },
+      { "name": "African pterodactyl", "meaning": "popular cryptozoological framing" }
     ],
-    "status": "documented",
+    "category": "CRYPTID",
+    "subcategory": "Reported pterosaur-like flying cryptid",
+    "tags": [
+      "africa",
+      "zambia",
+      "drc",
+      "angola",
+      "cryptid",
+      "pterosaur",
+      "swamp",
+      "kaonde",
+      "shoebill",
+      "cryptozoology"
+    ],
+    "status": "unverified",
     "description": {
-      "summary": "The kongamato is a cryptid reported from the swamps and rivers of Central and Southern Africa, particularly in Zambia and Zimbabwe.",
-      "full": "The kongamato is a cryptid reported from the swamps and rivers of Central and Southern Africa, particularly in Zambia and Zimbabwe. Described as a large flying reptile with leathery wings, a long beak or jaw, and red or black coloration, the kongamato bears a striking resemblance to pterosaurs—flying reptiles that went extinct approximately 66 million years ago. The name \\\"kongamato\\\" translates to \\\"overwhelmer of boats\\\" or \\\"breaker of boats\\\" in local Bantu languages, referring to the creature's reported aggressive behavior toward watercraft and those who travel the rivers. Reports come from both indigenous peoples with traditional knowledge of the creature and European explorers and administrators who documented these accounts in the early 20th century. While the kongamato has captured the imagination of cryptozoologists as a potential \\\"living dinosaur,\\\" no physical evidence has been scientifically verified. Skeptical explanations focus on misidentification of large birds native to the region, particularly the prehistoric-looking shoebill stork, or cultural folklore possibly inspired by pterosaur fossils."
+      "summary": "A reported flying creature of the swamps of north-western Zambia, eastern Angola, and the southern Democratic Republic of the Congo, said by Kaonde and Lunda informants to attack boats and inflict severe wounds, and frequently described in cryptozoological literature as resembling a pterosaur — a long-beaked, leathery-winged, toothed flying reptile.",
+      "full": "Kongamato is a cryptid reported from the swamp country of north-western Zambia (the Jiundu and surrounding marshes of the Mwinilunga District), eastern Angola, and the southern DRC. It owes its place in Western cryptozoology almost entirely to the British colonial administrator Frank Hulme Melland, whose 1923 book In Witchbound Africa: An Account of the Primitive Kaonde Tribe and Their Beliefs reported that Kaonde informants described a feared, water-dwelling creature called the kongamato — 'the overturner of boats' — which, when shown an illustration of a pterodactyl from one of his books, his informants identified as the same creature. Subsequent reports include G. Ward Price's 1925 retelling, while accompanying the Prince of Wales's tour of southern Africa, of an account given to him of a wounded man's claim to have been attacked by such a creature in a Zambian swamp; J. P. F. Brown's claimed 1956 sighting at Lake Bangweulu; and a 1957 Fort Rosebery (now Mansa) hospital case in which a man with a severe chest wound described being attacked by a 'large bird-like creature with a long beak and huge wings' and reportedly drew a picture resembling a pterosaur. American zoologist and cryptozoologist Roy P. Mackal led a 1980 expedition to the Jiundu Swamp area searching for kongamato but produced no specimen or photograph. Mainstream zoologists generally regard kongamato reports as a mixture of folkloric water-monster traditions, misidentification of large native birds (especially the shoebill, Balaeniceps rex, and the saddle-billed stork, Ephippiorhynchus senegalensis), and the artifacts of leading questions and book-illustration influence. The figure is regularly treated by 'living dinosaur' pop-cryptozoology, which the academic mainstream rejects."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Kaonde (a Bantu language of north-western Zambia and the southern DRC). The name is conventionally glossed in English-language cryptozoological literature as 'overturner / breaker of boats', from a verb root associated with capsizing.",
+      "meaning": "'The one who overturns / breaks boats.'",
+      "first_use": "First widely reported in English in Frank H. Melland's In Witchbound Africa (Seeley, Service & Co., 1923)."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "CRYPTID",
-      "type": "Reptilian/Pterosaur-like",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Flying cryptid",
+      "subtype": "Reported pterosaur-like creature",
+      "variant": "Central / southern African"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "olitiau", "name": "Olitiau", "relationship": "similar", "description": "Cameroonian flying cryptid; sometimes grouped with kongamato by cryptozoologists" },
+      { "id": "ropen", "name": "Ropen", "relationship": "similar", "description": "Reported pterosaur-like cryptid of Papua New Guinea" },
+      { "id": "mokele-mbembe", "name": "Mokele-mbembe", "relationship": "related", "description": "Other 'living dinosaur' cryptid of central African swamps; popularized by similar cryptozoological literature" },
+      { "id": "shoebill", "name": "Shoebill (Balaeniceps rex)", "relationship": "related", "description": "Real, prehistoric-looking African swamp bird often suggested as a misidentification source" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["reddish-brown to red", "black"],
+      "features": [
+        { "feature": "Leathery wings", "description": "Membranous (bat-like) wings, no feathers, with reported wingspans typically 4–7 ft (≈1.2–2.1 m), some accounts giving larger figures", "frequency": "common" },
+        { "feature": "Long toothed beak / jaw", "description": "Long narrow beak or jaw described as containing many small sharp teeth", "frequency": "common" },
+        { "feature": "Long thin tail", "description": "Some accounts describe a long thin tail, like that of a pterosaur", "frequency": "occasional" },
+        { "feature": "No feathers", "description": "Reported as wholly featherless, with leathery skin", "frequency": "common" }
+      ],
+      "morphology": "As reported, a small to medium-sized winged reptile reminiscent of pterosaur reconstructions; mainstream zoology has no recognized species matching this description in modern Africa."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Flight", "description": "Sustained powered flight in and around swamps and rivers", "frequency": "always", "evidence_level": "reported" },
+      { "ability": "Aggressive boat attacks", "description": "Reportedly attacks small boats and people travelling rivers, giving rise to the name", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Inflicting wounds", "description": "Reports of chest wounds and severe scratches following alleged encounters", "frequency": "occasional", "evidence_level": "reported" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "diurnal",
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["large swamps and marshes", "rivers", "remote wetlands of central / southern Africa"],
+      "diet": "Said to be carnivorous in cryptozoological accounts; no documented diet",
+      "patterns": [
+        "Reports cluster around large remote swamp systems, especially the Jiundu marshes (Mwinilunga District) and Lake Bangweulu",
+        "Indigenous accounts describe it as a feared inhabitant of demon-haunted swamps that locals avoid"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "North-western Zambia (Mwinilunga District and adjacent swamps), the Bangweulu wetlands of north-eastern Zambia, eastern Angola, and the southern Democratic Republic of the Congo, with secondary reports from Zimbabwe and Cameroon (where similar cryptids are reported under other names).",
+      "continents": ["Africa"],
+      "countries": ["Zambia", "Democratic Republic of the Congo", "Angola", "Zimbabwe"],
+      "regions": ["Mwinilunga District", "Bangweulu wetlands", "Jiundu Swamp", "Kafue floodplain", "Caprivi Strip"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Jiundu Swamp",
+        "location": {
+          "description": "Large remote wetland in the Mwinilunga District near the Zambia / DRC / Angola tri-border",
+          "country": "Zambia",
+          "region": "North-Western Province",
+          "coordinates": { "latitude": -11.7333, "longitude": 24.4333 }
+        },
+        "peak_period": "1923 onwards",
+        "notes": "Heart of the kongamato tradition reported by Frank Melland."
+      },
+      {
+        "name": "Bangweulu wetlands",
+        "location": {
+          "description": "Major Zambian wetland complex including Lake Bangweulu and surrounding swamps",
+          "country": "Zambia",
+          "region": "Luapula / Northern Province",
+          "coordinates": { "latitude": -11.0500, "longitude": 29.7500 }
+        },
+        "peak_period": "1956",
+        "notes": "Site of the 1956 J. P. F. Brown sighting claim."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "1923",
+        "circa": false,
+        "source": "Frank H. Melland, In Witchbound Africa (1923)"
+      },
+      "peak_activity_periods": [
+        { "period": "1923–1957", "description": "Cluster of colonial-era reports including Melland (1923), Ward Price (1925), Brown (1956), and the Fort Rosebery hospital case (1957)" },
+        { "period": "1980–present", "description": "Cryptozoological expeditions (Mackal 1980; later 'living pterosaur' enthusiasts)" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Reports draw on indigenous Kaonde, Lunda, and related Bantu folk traditions of dangerous swamp creatures, mediated by colonial-era British observers from the 1920s onward.",
+      "earliest_accounts": "Frank H. Melland's In Witchbound Africa (1923).",
+      "folklore_connections": "Often associated by cryptozoologists with other African 'living dinosaur' reports such as Mokele-mbembe (DRC swamps) and the Cameroonian olitiau."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1923-01-01", "event": "Frank H. Melland publishes In Witchbound Africa, including a chapter on the kongamato; reports that Kaonde informants identify a pterodactyl illustration as the kongamato", "significance": "Origin of the kongamato in Western cryptozoological literature", "source": "F. H. Melland, In Witchbound Africa (Seeley, Service & Co., 1923)" },
+      { "date": "1925-01-01", "event": "Newspaper correspondent G. Ward Price, accompanying the Prince of Wales's tour of southern Africa, reports an account given to him of a wounded man attacked by a kongamato-like creature in a Zambian swamp", "significance": "Second-hand colonial account that further publicized the cryptid", "source": "G. Ward Price, contemporary newspaper coverage" },
+      { "date": "1956-01-01", "event": "J. P. F. Brown reportedly observes two large flying creatures matching kongamato descriptions near Lake Bangweulu, Zambia", "significance": "Mid-20th-century cryptozoological landmark", "source": "Cryptozoological literature; Mackal (1987) cites the case" },
+      { "date": "1957-01-01", "event": "A patient at Fort Rosebery (Mansa) Hospital, Zambia, with a severe chest wound, reportedly describes being attacked by a 'large bird-like creature with a long beak and huge wings' and produces a sketch resembling a pterosaur", "significance": "Most-cited 20th-century anecdotal case", "source": "Cryptozoological literature; Mackal (1987)" },
+      { "date": "1980-01-01", "event": "Roy P. Mackal leads an expedition to the Jiundu and surrounding swamps in search of kongamato; no specimen or photograph is produced", "significance": "Most prominent academic-adjacent expedition", "source": "R. P. Mackal, Searching for Hidden Animals (1980) and follow-on writings" }
+    ],
+    "modern_era": "The kongamato remains a staple of pop-cryptozoology and 'living dinosaur' programming, but mainstream African zoology has produced no specimen, photograph, or independently verified evidence. Wetland conservation work in Bangweulu and Mwinilunga continues with no documented sightings of unknown flying reptiles."
   },
+
   "sightings": {
     "statistics": {
-      "total_documented": 0,
+      "total_documented": 4,
       "verified": 0,
-      "disputed": 0,
-      "debunked": 0
+      "disputed": 4,
+      "debunked": 0,
+      "date_range": { "earliest": "1923", "latest": "1957" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "kongamato-sighting-1923-melland",
+        "name": "Melland's Kaonde report",
+        "date": { "value": "1923-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Jiundu and surrounding swamps, Mwinilunga District",
+          "country": "Zambia",
+          "region": "North-Western Province",
+          "coordinates": { "latitude": -11.7333, "longitude": 24.4333, "precision": "region" }
+        },
+        "witnesses": { "count": 0, "types": ["Kaonde informants reported by F. H. Melland"], "credibility_factors": ["First-hand interview by colonial administrator", "No direct sighting by Melland himself"] },
+        "description": "Frank Melland, while serving as a magistrate in Northern Rhodesia, recorded Kaonde accounts of a creature called kongamato that attacked boats in remote swamps, was said to be reddish, leathery-winged, and toothed, and which his informants identified as a pterodactyl when shown an illustration.",
+        "credibility": { "rating": "low", "factors": ["Account is at second hand", "Identification was prompted by leading book illustration", "Cultural framing of 'demon-haunted swamps' may be misread as zoological description"], "notes": "The foundational kongamato source." },
+        "sources": ["F. H. Melland, In Witchbound Africa (1923)"],
+        "featured": true
+      },
+      {
+        "id": "kongamato-sighting-1957-fort-rosebery",
+        "name": "Fort Rosebery (Mansa) hospital case",
+        "date": { "value": "1957-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Fort Rosebery (modern Mansa) hospital, northern Zambia",
+          "country": "Zambia",
+          "region": "Luapula Province",
+          "coordinates": { "latitude": -11.1990, "longitude": 28.8940, "precision": "region" }
+        },
+        "witnesses": { "count": 1, "types": ["Patient (anonymous)"], "credibility_factors": ["Recorded as a hospital incident", "Single witness; no corroborating evidence"] },
+        "description": "A man with a severe chest wound was admitted to Fort Rosebery hospital and, when asked what attacked him, described 'a large bird-like creature with a long beak and huge wings' and reportedly produced a drawing resembling a pterosaur.",
+        "credibility": { "rating": "low", "factors": ["Single witness", "No surviving documentation independent of cryptozoological literature", "Plausible misidentification of stork or eagle attack"], "notes": "Often cited as the strongest individual kongamato anecdote, but the primary documentation is thin." },
+        "sources": ["R. P. Mackal, A Living Dinosaur? (1987)"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "kongamato-evidence-melland-1923",
+        "type": "book",
+        "name": "Melland — In Witchbound Africa (1923)",
+        "date": "1923",
+        "description": "Foundational source for the kongamato; chapter-length treatment based on Kaonde testimony.",
+        "status": "verified",
+        "source": "Melland, F. H. (1923)"
+      },
+      {
+        "id": "kongamato-evidence-mackal-1987",
+        "type": "book",
+        "name": "Mackal — A Living Dinosaur? In Search of Mokele-Mbembe (1987)",
+        "date": "1987",
+        "description": "Cryptozoological synthesis discussing kongamato among other African cryptids.",
+        "status": "disputed",
+        "source": "Mackal, R. P. (1987)"
+      }
+    ]
   },
+
   "theories": {
     "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "scientific": [
+      {
+        "name": "Misidentification of large birds (shoebill / saddle-billed stork)",
+        "description": "Mainstream zoology suggests reports are best explained by African swamp birds with prehistoric-looking silhouettes — particularly the shoebill (Balaeniceps rex), with a 2.4–2.6 m wingspan and a massive bill, and the saddle-billed stork (Ephippiorhynchus senegalensis) — combined with leading questions about pterosaurs.",
+        "proponents": ["Modern African ornithologists", "Skeptical cryptozoology critics (e.g., Daniel Loxton)"],
+        "evidence_cited": ["Shoebill silhouette and behavior in Bangweulu and Jiundu", "Documented prehistoric-looking morphology of B. rex", "Leading-question methodology of early cryptozoological interviews"]
+      },
+      {
+        "name": "Cultural memory or folklore-only origin",
+        "description": "Kongamato may be a purely folkloric figure of dangerous-swamp belief, perhaps reinforced by occasional discoveries of pterosaur fossils in central Africa, with no zoological referent.",
+        "proponents": ["Karl Shuker (mixed view)", "Modern folklore scholarship"],
+        "evidence_cited": ["Total absence of physical specimens", "Robust folkloric pattern of dangerous swamp creatures across Bantu central Africa"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "No physical evidence",
+        "description": "Despite a century of reports and several deliberate expeditions, no body, bones, photograph, or DNA evidence of an unknown flying reptile has been produced; mainstream zoology rejects the 'living pterosaur' framing.",
+        "proponents": ["Daniel Loxton", "Donald Prothero", "Mainstream paleontology"],
+        "evidence_cited": ["Absence of post-Cretaceous pterosaur fossils anywhere worldwide", "Failure of Mackal and later expeditions to produce evidence"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Kaonde and Lunda swamp-creature traditions",
+        "Wider Bantu folklore of dangerous wetland spirits"
+      ],
+      "stories": [
+        "Indigenous warnings against entering 'demon-haunted' swamps in north-western Zambia",
+        "Anecdotal 20th-century European traveler accounts retold in cryptozoological books"
+      ],
+      "beliefs": "Sensitivity note: Indigenous accounts of dangerous swamp beings should not be reductively conflated with the European 'living pterosaur' framing imposed by Melland and later cryptozoologists."
+    },
+    "indigenous": {
+      "cultures": ["Kaonde", "Lunda", "Bemba (adjacent traditions)"],
+      "significance": "The kongamato sits within long-standing Bantu traditions about water-spirits and the dangers of remote swamps; for Kaonde communities, the figure is a feature of cultural geography rather than a 'cryptozoological target'.",
+      "sensitivity_note": "Cryptozoological framing imposed by 1920s colonial observers risks misrepresenting the original cultural meaning of these accounts.",
+      "respect_guidelines": "Engage with Kaonde and Lunda communities directly when investigating; do not conflate folklore with zoology; do not reproduce colonial-era 'pterodactyl identification' methods."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Frank H. Melland — In Witchbound Africa (1923)",
+        "Roy P. Mackal — A Living Dinosaur? (1987)",
+        "Karl P. N. Shuker — In Search of Prehistoric Survivors (1995)"
+      ],
+      "film_tv": [
+        "MonsterQuest (History Channel) — episodes on African flying cryptids",
+        "Various 'living dinosaur' cable-TV documentaries"
+      ],
       "games": [],
-      "other": []
+      "other": [
+        "Standard entry in cryptozoological databases (CFZ, ICS, etc.)"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Frank H. Melland", "affiliation": "British colonial administrator (Northern Rhodesia)", "contribution": "Foundational documentation of Kaonde kongamato accounts", "period": "1910s–1939" },
+      { "name": "Roy P. Mackal", "affiliation": "University of Chicago (biology)", "contribution": "Cryptozoological expeditions to Zambia and DRC; principal academic-adjacent investigator", "period": "1980s–1990s" },
+      { "name": "Karl P. N. Shuker", "affiliation": "Independent zoologist and cryptozoologist", "contribution": "Critical comparative work on African cryptids including kongamato", "period": "1990s–present" }
+    ],
+    "organizations": [
+      { "name": "International Cryptozoology Society", "url": "https://www.cryptozoologysociety.org", "focus": "Cryptozoology peer review and conferences" },
+      { "name": "Centre for Fortean Zoology", "url": "https://www.cfz.org.uk", "focus": "Database and field research on global cryptids including kongamato" }
+    ],
+    "ongoing_studies": "Wetland conservation programs in the Bangweulu and Mwinilunga regions occasionally encounter kongamato folklore but produce no zoological evidence; cryptozoologically inclined groups continue periodic expeditions."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "melland-1923", "type": "book", "title": "In Witchbound Africa: An Account of the Primitive Kaonde Tribe and Their Beliefs", "authors": ["Frank H. Melland"], "publication": "Seeley, Service & Co.", "date": "1923" },
+    { "id": "mackal-1987", "type": "book", "title": "A Living Dinosaur? In Search of Mokele-Mbembe", "authors": ["Roy P. Mackal"], "publication": "E. J. Brill", "date": "1987", "isbn": "978-9004085435" },
+    { "id": "shuker-1995", "type": "book", "title": "In Search of Prehistoric Survivors", "authors": ["Karl P. N. Shuker"], "publication": "Blandford", "date": "1995", "isbn": "978-0713725438" },
+    { "id": "loxton-prothero-2013", "type": "book", "title": "Abominable Science! Origins of the Yeti, Nessie, and Other Famous Cryptids", "authors": ["Daniel Loxton", "Donald R. Prothero"], "publication": "Columbia University Press", "date": "2013", "isbn": "978-0231153201" },
+    { "id": "monstropedia-kongamato", "type": "website", "title": "Kongamato", "publication": "Monstropedia", "url": "https://www.monstropedia.org/index.php?title=Kongamato", "accessed": "2026-05-07" }
+  ]
 }
